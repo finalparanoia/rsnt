@@ -2,6 +2,9 @@
 
 一个轻量级、高性能的 ntfy 兼容通知服务器，使用 Rust + Axum 构建。
 
+**100% Pure VibeCoding**
+> 除了这句话都是AI写的
+
 ## 功能特点
 
 - ✅ **ntfy 兼容 API** - 支持现有的 ntfy CLI、手机 App 和 Web UI
